@@ -210,8 +210,14 @@ button:hover{
  }
 }
 </style>
-</head>
-<body>
+<style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
 
 <header role="region" aria-label="사이트 네비게이션">
  <div class="x-hero-0dsc">
@@ -224,20 +230,20 @@ button:hover{
  <li><a href="#summary">답변 정리 방법</a></li>
  <li><a href="#faq">FAQ</a></li>
  </ul>
- <a href="posts.html">글 목록</a></nav>
+ </nav>
  <div class="hamburger" onclick="document.getElementById('mobileNav').style.display='block'">☰ 메뉴</div>
  <div id="mobileNav" class="mobile-nav">
  <a href="#criteria">비교 전 조건</a>
  <a href="#questions">경계 확인 질문</a>
  <a href="#summary">답변 정리 방법</a>
  <a href="#faq">FAQ</a>
- <a href="#" onclick="document.getElementById('mobileNav').style.display='none'">✕ 닫기</a>
+ <a href="/" onclick="document.getElementById('mobileNav').style.display='none'">✕ 닫기</a>
  </div>
 </header>
 
 <main role="region" aria-label="메인 콘텐츠">
  <section id="hero" class="t-wrap-r4ro x-foot-suvf">
- <h1 class="t-ico-8sdn">화곡 가라오케 예약</h1>
+ <div class="t-ico-8sdn" data-bpaas-demoted-h1="1">화곡 가라오케 예약</div>
  <p class="m-card-gto7">조건별 비교 가이드를 통해 최적의 선택을 할 수 있도록 돕습니다. <span aria-hidden="true" data-t="a1b2c3d4">●</span></p>
  <button>비교 체크리스트 다운로드</button>
  </section>
@@ -270,6 +276,15 @@ button:hover{
  <section id="faq" class="t-wrap-r4ro x-foot-suvf">
  <h2 class="t-ico-8sdn">자주 묻는 질문</h2>
  <article>
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="화곡 가라오케 비교 전 조건 고정·포함과 별도 경계">
+<h1>화곡 가라오케 비교 전 조건 고정·포함과 별도 경계</h1>
+<h2>화곡 가라오케를 비교하기 전에 어떤 조건을 고정해야 하나요?</h2>
+<p>화곡 가라오케 조건별 비교는 비교 전에 인원과 시간, 룸 조건을 고정해야 의미가 있습니다. 후보마다 포함과 별도의 경계를 같은 질문으로 확인하고 답변을 나란히 정리하면, 조건이 제각각인 안내를 그대로 견주는 오류를 피할 수 있습니다.</p>
+<p>확인 기준: 비교 전 조건 고정 · 포함·별도 경계 질문 · 답변 정리 방식. 이 페이지는 t3-화곡-가라오케 클러스터 중에서도 화곡 가라오케 비교 전 조건 고정·포함과 별도 경계 각도만 다룹니다. 다음 단계로 <a href="https://hwagok-karaoke-insider.xyz/">화곡 노래방 선택 기준과 이동 팁은 무엇인가요?</a>에서 다음 조건을 확정하세요. <a href="/posts/gemini-coverage-20260719-0189.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
  <h3>화곡 가라오케는 어느 시간대에 가장 저렴한가요?</h3>
  <p>보통 평일 저녁 7시 이전과 새벽 2시 이후가 가장 저렴한 가격대로 운영됩니다. 다만, 사전 예약 시 추가 할인 혜택을 받을 수 있습니다.</p>
  </article>
